@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Donate Food</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h2>Donate Food</h2>
+  <form id="donateForm">
+    <label>Name:</label><input type="text" id="donorName" required>
+    <label>Address / Pin code:</label><input type="text" id="donorAddress" required>
+    <label>Contact number:</label><input type="tel" id="donorContact" required>
+    <label>Type of food:</label>
+    <select id="foodType">
+      <option>Veg</option>
+      <option>Non-Veg</option>
+    </select>
+    <label>Approx. servings:</label><input type="number" id="servings" required>
+    <label>Preferred pickup time:</label><input type="time" id="pickupTime" required>
+    <button type="submit">Submit Donation</button>
+  </form>
+  <a href="index.html">Back to Home</a>
+</body>
+</html>
